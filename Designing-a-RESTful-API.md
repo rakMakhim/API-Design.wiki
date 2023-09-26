@@ -1,5 +1,3 @@
-# Designing a RESTful API
-
 ## Good API Design
 ## Verbs
 ## REST and HTML
