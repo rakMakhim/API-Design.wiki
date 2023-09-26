@@ -2,6 +2,8 @@
 
 ## Good API Design
 ## Verbs
+## REST and HTML
+
 
 ## Good API Design
   - CLear Naming
