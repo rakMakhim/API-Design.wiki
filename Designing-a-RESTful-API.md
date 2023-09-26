@@ -1,9 +1,27 @@
 ## Table of Contents
+## Table of Contents
 - [Good API Design](#good-api-design)
+  - [Clear Naming](#clear-naming)
+  - [Clear Directions](#clear-directions)
+  - [Knowledge of use cases](#knowledge-of-use-cases)
+  - [Adoptability](#adoptability)
+  - [Versioning](#versioning)
+  - [Backwards Compatibility](#backwards-compatibility)
 - [Verbs](#verbs)
+  - [GET](#get)
+  - [DELETE](#delete)
+  - [PUT](#put)
+  - [POST](#post)
+  - [PATCH](#patch)
+  - [OPTIONS](#options)
+  - [HEAD](#head)
 - [REST and HTML](#rest-and-html)
 - [HTTP Codes](#http-codes)
 - [REST API Constraints](#rest-api-constraints)
+- [HTTP Method Idempotent and Safe](#http-method-idempotent-and-safe)
+- [Authn & Authz](#authn--authz)
+- [API Versioning](#api-versioning)
+- [Header](#header)
 
 ## Good API Design
   - Clear Naming
