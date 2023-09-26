@@ -1,20 +1,9 @@
 ## Table of Contents
 - [Good API Design](#good-api-design)
 - [Verbs](#verbs)
-  - [GET](#get)
-  - [DELETE](#delete)
-  - [PUT](#put)
-  - [POST](#post)
-  - [PATCH](#patch)
-  - [OPTIONS](#options)
-  - [HEAD](#head)
 - [REST and HTML](#rest-and-html)
 - [HTTP Codes](#http-codes)
 - [REST API Constraints](#rest-api-constraints)
-  - [Client-Server Architecture](#1-client-server-architecture)
-  - [Stateless Architecture](#2-stateless-architecture)
-  - [Cacheable](#3-cacheable)
-- [HTTP Method Idempotent and Safe](#http-method-idempotent-and-safe)
 
 ## Good API Design
   - Clear Naming
@@ -107,7 +96,7 @@ JSON - Notation, can add context to HTTP.
 
 Generally speaking only safe methods are cacheable. The state of the resources on the server needs to be exactly the same after repeated commands.
 
-###4. Layered System
+### 4. Layered System
 
 - The web has a series of layers working together to pass traffic.
 - Counting on direct connections or interactions adds hidden dependencies.
@@ -122,11 +111,11 @@ Generally speaking only safe methods are cacheable. The state of the resources o
 - Authentication
 - Authorization  
 
-###5. Code on Demand
+### 5. Code on Demand
 - When a client requests a resource, it also receives the code to act upon it. e.g. javascript webpages e.g gmail
 - Allows for flexibility, upgradeability and extensibility.
 
-###6. Uniform Interfaces Principles
+### 6. Uniform Interfaces Principles
 - Identification of resources
 - Manipulation of resources through these representations
 - Self-descriptive messages
