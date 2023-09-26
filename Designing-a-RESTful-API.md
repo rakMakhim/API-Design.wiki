@@ -89,7 +89,7 @@ JSON - Notation, can add context to HTTP.
   - Flexibility
 ### 3. Cacheable
 
-## HTTP Method Idempotent and Safe
+**HTTP Method Idempotent and Safe**
 
 | HTTP Method | Idempotent | Safe |
 |-------------|------------|------|
@@ -103,4 +103,31 @@ JSON - Notation, can add context to HTTP.
 
 
 - **Idempotence** means the result will never be changed, you can keep calling the method, but the response you get back will always be the same.
-- **Safety** is where the resource on the server is not changed in any way. Things might happen on the server, but the resource itself is not modified.
+- **Safety** is where the resource on the server is not changed in any way. Things might happen on the server, but the resource itself is not modified.  
+
+Generally speaking only safe methods are cacheable. The state of the resources on the server needs to be exactly the same after repeated commands.
+
+###4. Layered System
+
+- The web has a series of layers working together to pass traffic.
+- Counting on direct connections or interactions adds hidden dependencies.
+
+** Advantages **
+
+- DNS Lookups
+- Load balancers
+- Caching servers
+- Logging
+- Audit trails
+- Authentication
+- Authorization  
+
+###5. Code on Demand
+- When a client requests a resource, it also receives the code to act upon it. e.g. javascript webpages e.g gmail
+- Allows for flexibility, upgradeability and extensibility.
+
+###6. Uniform Interfaces Principles
+- Identification of resources
+- Manipulation of resources through these representations
+- Self-descriptive messages
+- Hypermedia as the engine of application state (HATEOAS)
