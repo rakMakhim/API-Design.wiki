@@ -120,3 +120,33 @@ Generally speaking only safe methods are cacheable. The state of the resources o
 - Manipulation of resources through these representations
 - Self-descriptive messages
 - Hypermedia as the engine of application state (HATEOAS)
+
+## Authn & Authz
+
+** Authn **
+- Authentication
+- Establish who you are
+- Login with credentials
+
+** Authz **
+- Authorization
+- Establish your permission
+- Restricted access
+
+## API Versioning 
+Header | URL
+
+** Header **
+
+- The accept header tells the API the data types and formats a client understands. 
+
+** Content negotiation in Accept Header
+- Establish the markup or notation (for example, xml or JSON)
+- Establish the media types (Structure of the markup)
+- Establish the version of the media type and resource 
+
+** Using the URL **
+- Clear and explicit 
+- Nothing is lost with copy/paste
+
+*change version if it is not backward compatible
