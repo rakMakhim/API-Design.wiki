@@ -123,12 +123,12 @@ Generally speaking only safe methods are cacheable. The state of the resources o
 
 ## Authn & Authz
 
-** Authn **
+**Authn**
 - Authentication
 - Establish who you are
 - Login with credentials
 
-** Authz **
+**Authz**
 - Authorization
 - Establish your permission
 - Restricted access
@@ -136,16 +136,16 @@ Generally speaking only safe methods are cacheable. The state of the resources o
 ## API Versioning 
 Header | URL
 
-** Header **
+**Header**
 
 - The accept header tells the API the data types and formats a client understands. 
 
-** Content negotiation in Accept Header
+**Content negotiation in Accept Header**
 - Establish the markup or notation (for example, xml or JSON)
 - Establish the media types (Structure of the markup)
 - Establish the version of the media type and resource 
 
-** Using the URL **
+**Using the URL**
 - Clear and explicit 
 - Nothing is lost with copy/paste
 
